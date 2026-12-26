@@ -17,7 +17,7 @@
 
 ## About me
 
-I am a frontend-focused full-stack software engineer with **4+ years of professional experience** building maintainable, accessible web applications. I combine frontend development with React, Vue.js, Angular and TypeScript with full-stack experience in Node.js, Express and MongoDB.
+I am a frontend-focused full-stack software engineer with **5+ years of professional experience** building maintainable, accessible web applications. I combine frontend development with React, Vue.js, Angular and TypeScript with full-stack experience in Node.js, Express and MongoDB.
 
 Professionally, I have developed and modernised e-commerce platforms, customer portals, trade-in, streaming/TV and B2B products. I work with micro-frontends, reusable component libraries, design systems, state and data-flow design, API integration, automated testing and CI/CD. I communicate clearly, collaborate effectively in cross-functional Scrum and Kanban teams, and take ownership from implementation through delivery and maintenance.
 
