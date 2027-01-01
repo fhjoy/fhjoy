@@ -8,7 +8,9 @@
 <p align="center">
   <a href="https://fhjoy.github.io/portfolio/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/faisal-hossain-de/">LinkedIn</a> ·
-  <a href="https://github.com/fhjoy?tab=repositories">Repositories</a>
+  <a href="https://github.com/fhjoy?tab=repositories">Repositories</a> ·
+  <a href="https://fhjoy.github.io/portfolio/legal/#impressum">Impressum</a> ·
+  <a href="https://fhjoy.github.io/portfolio/legal/#datenschutz">Datenschutz</a>
 </p>
 
 <p align="center">
